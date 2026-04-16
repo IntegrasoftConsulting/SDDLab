@@ -1,0 +1,13 @@
+{
+  "name": "NET 10 SDD Lab",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "saoudrizwan.claude-dev", // Extensión de Cline
+        "ms-dotnettools.csdevkit",
+        "Codeium.codeium"
+      ]
+    }
+  }
+}
